@@ -1,0 +1,126 @@
+<style>
+    h1 , p , form{
+        text-align: center;
+    }
+</style>
+
+<h1>Form Tags</h1>
+
+<form id="student-form" style="text-align: center;">
+    <table>
+        <tr>
+            <td>
+                <label for="name">Student Name</label>
+            </td>
+            <td>
+                <input id="name" type="text" required placeholder="enter your name">
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <label for="">Age </label>
+            </td>
+            <td>
+                <input type="number">
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <label for="">Email</label>
+            </td>
+            <td>
+                <input type="email" value="user@gmail.com" readonly>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <label for="">Birth Date</label>
+            </td>
+            <td>
+                <input type="date" value="2026-01-01">
+            </td>
+        </tr><tr>
+            <td>
+                <label for="">Birth Time</label>
+            </td>
+            <td>
+                <input type="time" value="23:50:12">
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <label for="">Phone</label>
+            </td>
+            <td>
+                <input type="tel">
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <label for="">Picture</label>
+            </td>
+            <td>
+                <input type="file" multiple>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <label for="">Gender</label>
+            </td>
+            <td>
+                <label for="male">male</label>
+                <input type="radio" id="male" name="gender" required>
+                <label for="female">female</label>
+                <input type="radio" id="female" name="gender" required>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <label for="">Verification</label>
+            </td>
+            <td>
+                <input type="checkbox" checked>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <label for="">Education</label>
+            </td>
+            <td>
+                <select>
+                    <option value="" hidden>Choose Any</option>
+                    <option value="bachelor" disabled>Bachelor</option>
+                    <option value="master" selected>Master</option>
+                    <option value="phd">PhD</option>
+                </select>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <label for="">Description</label>
+            </td>
+            <td>
+                <textarea rows="5" cols="30">default bio</textarea>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <button type="submit">Submit</button>
+            </td>
+            <td>
+                <button type="reset">Reset</button>
+            </td>
+        </tr>
+    </table>
+</form>
+
+<p>Tags : input , label , form , select , option , textarea , button</p>
+<p>
+    Input Types : text , number , email , date , time , radio,
+                    checkbox , tel , file 
+</p>
+<p>
+    Attributes : type , for , id , name , value , required , readonly, 
+                checked , selected , hidden , disabled , rows , cols,
+                multiple  , submit , reset, placeholder
+</p>

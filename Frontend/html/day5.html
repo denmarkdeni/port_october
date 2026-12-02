@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Css</title>
+    <style>
+        #list2{
+            color: green;
+        }
+    </style>
+    <link rel="stylesheet" href="../css/day1.css">
+</head>
+<body>
+    <h1 id="heading" class="heading">CSS = Cascading Style Sheet</h1>
+    <h2>Connection Method</h2>
+    <ul>
+        <li style="color: red;">inline</li>
+        <li id="list2">internal</li>
+        <li class="list3">external</li>
+    </ul>
+    <h2>Selectors</h2>
+    <ul>
+        <li>tag ( h1 , p ) </li>
+        <li id="second">id ( #idname )</li>
+        <li class="third">class ( .classname )</li>
+        <li>group ( h1 , h2) </li>
+        <li>universal ( * ) </li>
+        <li>descendant (ul li)</li>
+        <li>attribute ( input[type="text"] )</li>
+        <li>pseudo classes</li>
+        <li>pseudo elements</li>
+    </ul>
+    <h2>Specificity ( priority )</h2>
+    <ul id="group3">
+        <li>inline</li>
+        <li>internal</li>
+        <li>external</li>
+        <li>id</li>
+        <li>class</li>
+        <li>tag</li>
+    </ul>
+    <input type="text" placeholder="text">
+    <input type="email" placeholder="email">
+    <input type="number" placeholder="number">
+</body>
+</html>

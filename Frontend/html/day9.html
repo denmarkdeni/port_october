@@ -1,0 +1,66 @@
+<h1>position</h1>
+
+<ul>
+    <li>static</li>
+    <li>relative</li>
+    <li>absolute</li>
+    <li>fixed</li>
+    <li>sticky</li>
+</ul>
+
+<ul>
+    <li>top</li>
+    <li class="first">bottom</li>
+    <li>left</li>
+    <li>right</li>
+    <li>z-index</li>
+</ul>
+
+<style>
+    .box1{
+        position: relative;
+        background-color: bisque;
+        /* left: 100px; */
+        /* right: 100px; */
+        /* top: 100px; */
+        /* bottom: 100px; */
+        z-index: 3;
+    }
+    .first{
+        position: relative;
+        z-index: 2;
+    }
+    .box{
+        border: 1px solid black;
+        width: 50%;
+        height: 100px;
+        margin: 10px;
+        border-radius: 10px;
+        text-align: center;
+    }
+    .box2{
+        background-color: azure;
+        position: absolute;
+        /* right: 100px;
+        top: 100px; */
+        z-index: 2;
+    }
+    .box3{
+        background-color: chartreuse;
+        position: fixed;
+        bottom: 10px;
+        right: 10px;
+    }
+    .box4{
+        background-color: darkgray;
+        position: sticky;
+        bottom: 10px;
+        left: 300px;
+    }
+</style>
+<div class="box1 box">relative <p>actual position</p><p>space remains</p></div>
+<div class="box2 box">absolute <p>parent postition</p><p>spact removed</p></div>
+<div class="box3 box">fixed</div>
+<div class="box4 box">sticky</div>
+
+<div class="box"></div>

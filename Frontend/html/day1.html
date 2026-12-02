@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>first day</title>
+</head>
+<body>
+    <h1>First Day HTML</h1>
+    <h2>heading</h2>
+    <h6>smallest heading</h6>
+
+    <p>http://127.0.0.1:5500/html/day1.html</p>
+
+    <ol>
+        <li>http = hypertext transfer protocol</li>
+        <li>127.0.0.1 = localhost</li>
+        <li>5500 = port</li>
+        <li>/html/day1.html = path</li>
+    </ol>
+
+    <pre>http  localhost  port  path</pre>
+
+    <table border="1" style="text-align: center;">
+        <tr style="background-color: green;">
+            <th>s.no</th>
+            <th>name</th>
+            <th>age</th>
+            <th>course</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td colspan="2">ashok</td>
+            <!-- <td>22</td> -->
+            <td>python</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>gopi</td>
+            <td>23</td>
+            <td rowspan="2">java</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>selva</td>
+            <td>25</td>
+            <!-- <td>java</td> -->
+        </tr>
+    </table>
+
+    <p>attribute = extra keyword in open tag</p>
+
+    <div>
+        <h2>amazon</h2>
+        <p>is a top most shopping platform</p>
+    </div>
+
+    <h2>do things <span style="color:blue;">today</span></h2>
+
+    <h1>Hypertext Markup Language</h1>
+
+    <ul>
+        <li>html = parent tag</li>
+        <li>head = useful for search engine</li>
+        <li>body = actual content for pages</li>
+    </ul>
+
+
+    <form id="contact-form">
+        <input
+            type="text"
+            name="name"
+            placeholder="Your Name"
+            required
+        >
+
+        <input
+            type="email"
+            name="email"
+            placeholder="Your Email"
+            required
+        >
+
+        <input
+            type="text"
+            name="title"
+            placeholder="Subject"
+            required
+        >
+
+        <textarea
+            name="message"
+            placeholder="Your Message"
+            required
+        ></textarea>
+
+        <button type="submit">Send Message</button>
+
+        <p id="status"></p>
+    </form>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+    <script>
+        // Initialize EmailJS
+        emailjs.init({
+            publicKey: "BoD9lvpZEXv_ZyJDI"
+        });
+
+        const form = document.getElementById("contact-form");
+        const status = document.getElementById("status");
+
+        form.addEventListener("submit", function (event) {
+            event.preventDefault();
+
+            status.textContent = "Sending...";
+
+            emailjs.sendForm(
+                "service_87irjw8",
+                "template_ukc327a",
+                form
+            )
+            .then(() => {
+                status.textContent = "Message sent successfully!";
+                form.reset();
+            })
+            .catch((error) => {
+                console.error("Email error:", error);
+                status.textContent = "Failed to send message.";
+            });
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!-- 
+<h1>Media Query</h1>
+
+<p>make webpage responsive with device width</p>
+
+<div class="grid">
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim, ipsum?</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim, ipsum?</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim, ipsum?</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim, ipsum?</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim, ipsum?</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim, ipsum?</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim, ipsum?</p>
+</div>
+
+<style>
+    body{
+        font-size: 1.5em;
+    }
+    .grid{
+        border: 1px solid black;
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        gap: 20px;
+        padding: 20px;
+    }
+    .grid p{
+        text-align: center;
+        background-color: rgb(244, 135, 3);
+        padding: 10px;
+        border-radius: 10px;
+    }
+    .grid p::first-letter{
+        color: blueviolet;
+        font-size: 1.5em;
+    }
+    @media (min-width:600px) and (max-width:1000px){
+        .grid{
+            grid-template-columns: repeat(2, 1fr) ;
+        }
+    }
+    @media (max-width:600px){
+        .grid{
+            grid-template-columns: 1fr;
+        }
+        body{
+            font-size: 1em;
+        }
+    }
+
+    :root{
+        --my-btn-color: red;
+        --fav-color: rgb(26, 84, 8);
+        --my-font-size: 30px;
+    }
+    p{
+        /* background-color: rgb(165, 66, 82); */
+        background-color: var(--fav-color);
+        color: white;
+        font-size: var(--my-font-size);
+    }
+    h1{
+        background-color:var(--fav-color);
+        color: white;
+        font-size: calc(var(--my-font-size) + 10px);
+    }
+</style>
+
+<h1>Css Variable</h1>
+
+<p>used to store a value that can be reuse later</p>
+<p>used to prevent redundancy</p>
+<p>dry - don't repeat yourself</p>
+<p>must start with --</p>
+<p>must use with var()</p>
+
+<p>var() , calc() = css functions</p> -->
+
+<div class="dvd">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Asperiores, adipisci natus numquam sint eum ea quidem nemo fugit dicta provident soluta molestias error tempora magni! Excepturi quis exercitationem corporis explicabo nostrum veritatis, tempore harum provident maiores. Excepturi odit voluptate qui mollitia consequuntur et, impedit dolore ut explicabo neque corporis quas labore iure aliquid deserunt quisquam! Ullam voluptates magnam libero excepturi in, suscipit laudantium impedit dolor hic beatae, eius molestias delectus at dolorum id voluptatum nihil harum enim, magni deleniti. Neque dolorum fugiat atque cumque veniam error voluptatibus nesciunt, placeat, ab laudantium tempora dicta sapiente eos dolorem corrupti. Aspernatur, nesciunt ducimus.</div>
+<h1 class="heading">Hello world</h1>
+
+<style>
+    .heading{
+        text-align: center;
+        filter: blur(0px) ;
+    }
+    body{
+        background-color: blue;
+        color: white;
+        /* filter: blur(5px); */
+        /* filter: brightness(120%); */
+    }
+    .dvd{
+        border: 1px solid black;
+        background: url(../static/nature.jpeg) no-repeat center;
+        background-size: cover;
+        width: 100%;
+        height: 100%;
+        text-align: center;
+        font-weight: 900;
+        /* filter: saturate(50%) brightness(120%) blur(2px) sepia(100%); */
+        /* animation: move 2s linear; */
+        /* filter: grayscale(100%); */
+        transition: filter 0.3s ease;
+        /* filter: drop-shadow(0px 6px 8px rgba(0, 0, 0, 0.4)); */
+    }
+    .dvd:hover{
+        filter: grayscale(0%);
+    }
+    @keyframes move{
+        0% {}
+        20%{color: white;background-color: black;transform: translate(0px, 250px);}
+        40%{}
+        60%{}
+        100%{}
+    }
+</style>

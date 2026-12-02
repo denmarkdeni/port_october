@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fresh Fruits Shop</title>
+    <style>
+        /* General Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f8fff5;
+            color: #333;
+        }
+
+        /* Header */
+        header {
+            background-color: #2e7d32;
+            color: white;
+            padding: 20px 60px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo h2 {
+            font-size: 28px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 16px;
+        }
+
+        /* Hero Section */
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 60px;
+            background-color: #e8f5e9;
+        }
+
+        .hero-content {
+            width: 50%;
+        }
+
+        .hero-content h1 {
+            font-size: 45px;
+            color: #1b5e20;
+            margin-bottom: 20px;
+        }
+
+        .hero-content p {
+            font-size: 18px;
+            line-height: 1.7;
+            margin-bottom: 25px;
+        }
+
+        .hero-image {
+            width: 45%;
+        }
+
+        .hero-image img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 15px;
+        }
+
+        button {
+            background-color: #ff9800;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        /* About Section */
+        .about {
+            text-align: center;
+            padding: 50px 150px;
+        }
+
+        .about h2 {
+            font-size: 32px;
+            color: #2e7d32;
+            margin-bottom: 20px;
+        }
+
+        .about p {
+            font-size: 17px;
+            line-height: 1.8;
+        }
+
+        /* Fruits Section */
+        .fruits {
+            padding: 50px 60px;
+            text-align: center;
+        }
+
+        .fruits h2 {
+            font-size: 35px;
+            color: #2e7d32;
+            margin-bottom: 15px;
+        }
+
+        .section-description {
+            font-size: 17px;
+            margin-bottom: 40px;
+        }
+
+        .fruit-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .fruit-card {
+            background-color: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .fruit-card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .fruit-card h3 {
+            font-size: 24px;
+            color: #2e7d32;
+            margin: 15px 0;
+        }
+
+        .fruit-card p {
+            font-size: 15px;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        .fruit-card h4 {
+            font-size: 18px;
+            color: #e65100;
+            margin-bottom: 15px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #1b5e20;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        footer h2 {
+            margin-bottom: 10px;
+        }
+
+        footer p {
+            margin: 8px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            <h2>Fresh Basket</h2>
+        </div>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Our Fruits</a>
+            <a href="#">About Us</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Fresh Fruits, Healthy Life!</h1>
+
+            <p>
+                Enjoy nature's goodness with our handpicked fresh fruits.
+                We bring you delicious, juicy, and nutritious fruits directly
+                from farms to your home.
+            </p>
+
+            <button>Explore Fruits</button>
+        </div>
+
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?w=800"
+                 alt="Fresh fruits in a basket">
+        </div>
+    </section>
+
+    <!-- Fruits Section -->
+    <section class="fruits">
+        <h2>Our Fresh Fruits</h2>
+
+        <p class="section-description">
+            Discover our collection of fresh and delicious fruits.
+        </p>
+
+        <div class="fruit-container">
+
+            <div class="fruit-card">
+                <img src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=500"
+                     alt="Fresh bananas">
+
+                <h3>Banana</h3>
+
+                <p>
+                    Naturally sweet and rich in potassium.
+                    Perfect for your daily energy needs.
+                </p>
+
+                <h4>₹60 / Dozen</h4>
+
+                <button>Buy Now</button>
+            </div>
+
+            <div class="fruit-card">
+                <img src="https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?w=500"
+                     alt="Fresh red apples">
+
+                <h3>Apple</h3>
+
+                <p>
+                    Crisp, juicy, and full of nutrients.
+                    A delicious choice for a healthy lifestyle.
+                </p>
+
+                <h4>₹150 / Kg</h4>
+
+                <button>Buy Now</button>
+            </div>
+
+            <div class="fruit-card">
+                <img src="https://images.unsplash.com/photo-1553279768-865429fa0078?w=500"
+                     alt="Fresh mangoes">
+
+                <h3>Mango</h3>
+
+                <p>
+                    Sweet and delicious tropical fruit.
+                    Enjoy the wonderful taste of summer.
+                </p>
+
+                <h4>₹100 / Kg</h4>
+
+                <button>Buy Now</button>
+            </div>
+
+            <div class="fruit-card">
+                <img src="https://images.unsplash.com/photo-1547514701-42782101795e?w=500"
+                     alt="Fresh oranges">
+
+                <h3>Orange</h3>
+
+                <p>
+                    Juicy citrus fruit packed with vitamin C.
+                    A refreshing treat for everyone.
+                </p>
+
+                <h4>₹80 / Kg</h4>
+
+                <button>Buy Now</button>
+            </div>
+
+            <div class="fruit-card">
+                <img src="https://images.unsplash.com/photo-1601004890684-d8cbf643f5f2"
+                     alt="Fresh grapes">
+
+                <h3>Strawberry</h3>
+
+                <p>
+                    Small, juicy, and naturally sweet.
+                    A perfect snack for any time.
+                </p>
+
+                <h4>₹120 / Kg</h4>
+
+                <button>Buy Now</button>
+            </div>
+
+            <div class="fruit-card">
+                <img src="https://images.unsplash.com/photo-1543168256-418811576931?w=500"
+                     alt="Fresh strawberries">
+
+                <h3>Strawberry</h3>
+
+                <p>
+                    Delicious red berries with a sweet
+                    and slightly tangy flavour.
+                </p>
+
+                <h4>₹200 / Box</h4>
+
+                <button>Buy Now</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h2>Fresh Basket</h2>
+
+        <p>
+            Bringing freshness and happiness to your home.
+        </p>
+
+        <p>© 2026 Fresh Basket. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

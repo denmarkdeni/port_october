@@ -1,0 +1,86 @@
+<h1>Transition</h1>
+
+<li>property</li>
+<li>duration</li>
+<li>timing-function ( ease , linear )</li>
+<li>delay</li>
+
+<h1>Transform</h1>
+
+<li>scale</li>
+<li>rotate</li>
+<li>translate</li>
+<li>skew</li>
+
+<style>
+    :root{
+        color-scheme: light dark;
+        --bg-color: light-dark(white , black);
+        --text-color: light-dark(black , white);
+    }
+    body{
+        background-color: var(--bg-color);
+        color: var(--text-color);
+    }
+    .box{
+        border: 1px solid rgb(255, 255, 255);
+        height: 10%;
+        margin: 20px;
+        padding: 20px;
+        border-radius: 20px;
+        text-align: center;
+        transition: all 1s linear;
+    }
+    .box1:hover{
+        background-color: white;
+        color: black;
+    }
+    .box2{
+        background-color: brown;
+    }
+    .box2:hover{
+        /* background-color: transparent; */
+        /* visibility: hidden;  */
+        opacity: 0;
+    }
+    .grid{
+        height: auto;
+        display: grid;
+        grid-template-columns: repeat(4 , 1fr);
+        gap: 20px;
+    }
+    .grid div{
+        border: 1px solid white;
+        border-radius: 10px;
+        transition: all 0.5s ease;
+    }
+    .grid div:hover{
+        cursor: pointer;
+    }
+    .t1:hover{
+        transform: scale(1.1);
+        background-color: red;
+    }
+    .t2:hover{
+        transform: rotate(30deg);
+        background-color: green;
+    }
+    .t3:hover{
+        transform: translate(20px , -20px);
+        background-color: blue;
+    }
+    .t4:hover{
+        transform: skew(20deg);
+        background-color: cadetblue;
+    }
+</style>
+
+<div class="box box1">transition1</div>
+<div class="box box2">transition2</div>
+
+<div class="box grid">
+    <div class="t1">scale</div>
+    <div class="t2">rotate</div>
+    <div class="t3">translate</div>
+    <div class="t4">skew</div>
+</div>

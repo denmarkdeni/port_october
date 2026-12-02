@@ -1,0 +1,87 @@
+<h1>Pseudo Classes</h1>
+
+<p>used to style the elements when in a special state</p>
+
+<p>hover , focus , first-child , nth-child</p>
+<p>link , visited , active</p>
+
+<div class="box">
+    <a class="child2" href="#">item2</a>
+    <div class="child1">item1</div>
+    <div class="child3">item3</div>
+    <a class="child4" href="#">item4</a>
+</div>
+
+<style>
+    .box{
+        border: 1px solid black;
+        padding: 10px;
+        margin: 10px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+        border-radius: 20px;
+    }
+    .box div , .box a{
+        border: 1px solid green;
+        border-radius: 5px;
+        padding: 10px;
+    }
+    .child1:hover{
+        background-color: red;
+    }
+    .child2:focus{
+        background-color: green;
+        color: white;
+    }
+    .box div:first-child{
+        border: 1px solid red;
+    }
+    .box div:nth-child(2){
+        border: 1px solid blue;
+    }
+    .box a:link{
+        color: green;
+    }
+    .box a:visited{
+        color: red;
+    }
+    .box a:active{
+        color: black;
+        font-weight: 900;
+        transition: all 0.5s linear;
+    }
+</style>
+
+<h2>Psuedo Elements</h2>
+
+<p>used to style the content of the element</p>
+
+<p>before , after , selection , first-line , first-letter</p>
+
+<p class="para1">
+    dog crossed the bridge
+</p>
+
+<style>
+    .para1::before{
+        content: "The";
+        color: red;
+        font-size: 2em;
+    }
+    .para1::after{
+        content: "in India.";
+        color: rgb(255, 119, 0);
+        font-size: 1.5em;   
+        font-weight: 900;
+    }
+    .para1::first-letter{
+        font-size: 2.5em;
+        color: green;
+    }
+    p::selection{
+        background-color: rgb(222, 232, 27);
+        color: white;
+    }
+</style>

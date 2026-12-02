@@ -1,0 +1,49 @@
+.list3{
+    color : blue ;
+}
+
+/* 
+    .list3 = selector
+    color = property-name
+    blue = property-value
+    color:blue ; = declaration
+    all = rule
+*/
+
+li{
+    color: darkslategray;
+}
+#second{
+    color: aqua;
+}
+.third{
+    color: chocolate;
+}
+h1 , h2{
+    color: darkred;
+}
+*{
+    /* font-size: 1.1em; */
+    font-weight: 500;
+    /* font-family: serif ; */
+}
+
+#group3 li{
+    color: darkolivegreen ;
+}   
+input[type="email"]{
+    color: blueviolet;
+}
+
+h1{
+    color: red;
+}
+#heading{
+    color: green;
+}
+.heading{
+    color: blue;
+}
+#heading{
+    color: goldenrod;
+}

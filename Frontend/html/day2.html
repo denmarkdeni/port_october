@@ -1,0 +1,63 @@
+<style>
+    html{
+        scroll-behavior: smooth;
+    }
+</style>
+<!-- media tags  -->
+<h1 id="top">media</h1>      <!-- container tag -->
+<ul>
+    <li>img</li>
+    <li>video</li>
+    <li>audio</li>
+    <li>iframe</li>
+</ul>
+
+<img src="../static/nature.jpeg" alt="no image" width="300"> <!-- empty tag -->
+<img src="https://img.magnific.com/free-photo/red-geranium-flowers-dark-background_84443-82204.jpg?semt=ais_hybrid&w=740&q=80" alt="" width="300">
+<ul>
+    <li>relative path</li>
+    <ol>
+        <li>. = current folder</li>
+        <li>.. = parent folder</li>
+        <li>../static/nature.jpeg</li>
+    </ol>
+    <li>absolute path</li>
+    <ol>
+        <li>full path</li>
+        <li>C://users/maria-deniston/lgm/Oct_frontend/static/nature.jpeg</li>
+        <li>https://img.magnific.com/free-photo/red-geranium-flowers-dark-background_84443-82204.jpg?semt=ais_hybrid&w=740&q=80</li>
+    </ol>
+</ul>
+
+<video src="../static/video.mp4" width="300" controls></video>
+<video controls width="300">
+    <source src="../static/video.mp4">
+    <source src="../static/video.mkv">
+    <source src="../static/video.ogg">
+</video>
+
+<audio src="../static/audio.mp3" controls></audio>
+
+<iframe src="https://www.flipkart.com/" frameborder="1"></iframe>
+
+<ul>
+    <!-- anchor -->
+    <li>
+        <a href="https://www.amazon.com">Amazon</a>     
+    </li>
+    <li>
+        <a href="https://www.myntra.com" target="_blank">Myntra</a>
+    </li>
+    <li>
+        <a href="#top">Scroll Top</a>
+    </li>
+    <li>
+        <a href="mailto:name@gmail.com">mail us</a>
+    </li>
+    <li>
+        <a href="tel:9876543425">call us</a>
+    </li>
+    <li>
+        <a href="../static/audio.mp3" download>download mp3 file</a>
+    </li>
+</ul>

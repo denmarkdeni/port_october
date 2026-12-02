@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Card Solution</title>
+    <style>
+        /* Base root font size (1rem = 16px) */
+        html {
+            font-size: 16px;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .profile-card {
+            /* Dimensions & Box-Sizing */
+            width: 350px;
+            height: 260px;
+            padding: 25px;
+            box-sizing: border-box;
+            
+            /* Visual Styling & Shadow */
+            background-color: #ffffff;
+            border: 1px solid #ddd;
+            border-radius: 15px;
+            box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.15);
+            
+            /* Overflow control (change to 'hidden' to hide scrollbar) */
+            overflow: scroll;
+            
+            /* Parent font-size for 'em' calculation */
+            font-size: 16px;
+        }
+
+        .profile-card h1 {
+            margin-top: 0;
+            /* Relative to root html (2 * 16px = 32px) */
+            font-size: 2rem;
+        }
+
+        .profile-card .bio {
+            /* Relative to .profile-card parent (1.2 * 16px = 19.2px) */
+            font-size: 1.2em;
+            line-height: 1.4;
+        }
+
+        .status {
+            display: inline-block;
+            background-color: #28a745;
+            color: white;
+            padding: 4px 10px;
+            border-radius: 12px;
+            font-size: 0.85rem;
+            /* Change to 'hidden' to hide it while keeping its space */
+            visibility: visible;
+        }
+
+        .footer-note {
+            margin-top: 15px;
+            font-size: 0.9rem;
+            /* Transparency level (0 to 1) */
+            opacity: 0.7;
+        }
+    </style>
+</head>
+<body>
+    <div class="profile-card">
+        <span class="status">Online</span>
+        <h1>Alex Rivera</h1>
+        <p class="bio">
+            Frontend developer learning CSS layout models, relative units, and visual effects. Scroll down inside this card to see the overflow property in action!
+        </p>
+        <p class="footer-note">Member since 2026</p>
+    </div>
+</body>
+</html>
