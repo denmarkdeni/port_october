@@ -40,3 +40,4 @@ console.log(["no" , "thanks" , "bye"].sort());
 console.log(numbers.sort((a,b)=> a-b));
 
 console.log(numbers);
+
