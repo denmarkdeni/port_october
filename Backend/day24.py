@@ -85,3 +85,5 @@ v4.travel()
 # add(5,10)
 # add("5","10")
 
+# allowing the same function,to behave differently 
+# depending on the object
